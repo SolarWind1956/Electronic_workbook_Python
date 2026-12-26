@@ -1169,7 +1169,7 @@ https://test.pypi.org
 Email:		solar_wind1956@yahoo.com
 Name:		Sergej Heckel
 UserName:	SolarWind2026
-Password:	SerhiiHekkel2026)
+Password:	
 
 Account recovery codes
 
