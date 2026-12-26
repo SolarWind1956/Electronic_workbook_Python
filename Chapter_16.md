@@ -1204,15 +1204,6 @@ you may permanently lose access to your PyPI account!
 
 PyPI recovery codes
 
-### e1ea1d99672877b4 - эти уже использованы
-### 32a2b01eeeb2d413
-8e1546510a201222
-64f248124ff6ac61
-8996c1525c663fdf
-77a111574d7d5247
-da987a8d2f51459d
-368a8ea78088327f
-
 После завершения регистрации и подтверждения адреса электронной почты 
 необходимо сгенерировать токен API. 
 
@@ -1228,7 +1219,6 @@ da987a8d2f51459d
 
 [testpypi]
   username = __token__
-  password = pypi-AgENdGVzdC5weXBpLm9yZwIkZWIzNzY4MTAtNzFiMy00NzQyLTllNDQtZTIwMjg1YmUyZDgzAAIqWzMsImRlYTA5YjE3LWQ3NGQtNDBhOC04YjRhLWY2NDA4ODdiZGFlYSJdAAAGIP7DtGHoC13Q2-jFR-wcqs7ZycMi1_YTECjVPc4UeGeR
 
 Чтобы получить токен API пришлось установить на мобиле с Android приложение
 FreeOTP+,
